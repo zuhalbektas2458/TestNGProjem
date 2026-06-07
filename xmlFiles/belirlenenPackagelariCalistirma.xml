@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!-- örnek yorum
+
+    3- K23 package'indaki tum class'lari calistirin
+-->
+
+<suite name="package suite">
+    
+    <test name="istenen package'lari calistirma">
+        
+        <packages>
+            <package name="tests.K26_htmlReports"></package>
+        </packages>
+    </test>
+</suite>
